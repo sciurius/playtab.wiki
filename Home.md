@@ -1,6 +1,5 @@
 # PLAYTAB
-
-App::Music::PlayTab - Print chords of songs in a tabular fashion.
+Utility to print chords of songs in a tabular fashion.
 
 # SYNOPSIS
 
