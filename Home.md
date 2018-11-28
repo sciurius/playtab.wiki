@@ -37,7 +37,7 @@ important for melody instruments. And usually I cannot turn over the
 pages while playing.
 
 For more info and examples,
-see http://johan.vromans.org/software/sw\_playtab.html .
+see http://johan.vromans.org/software/sw_playtab.html .
 
 **playtab** is just a trivial wrapper around the App::Music::PlayTab module.
 
@@ -130,7 +130,7 @@ For example:
     | f- . | c7 . | f- . | aso . |
     | as f7 | bes-7 es7 | as - | bes-7 es7 |
 
-To see how this looks, see http://johan.vromans.org/software/sw\_playtab.html .
+To see how this looks, see http://johan.vromans.org/software/sw_playtab.html .
 
 You can modify the width of the bars with a '!w' control. Standard
 width of a beat is 30. '!w +5' increases the width to 35. '!w 25' sets
